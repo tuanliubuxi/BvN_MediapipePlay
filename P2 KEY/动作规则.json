@@ -1,0 +1,543 @@
+{
+    "py/object": "entity.game.Game",
+    "name": "BvN动作规则",
+    "image": "",
+    "type": "动作游戏",
+    "description": "BvN游戏的动作判定规则",
+    "actions": [
+        {
+            "py/object": "entity.action.Action",
+            "name": "攻击",
+            "level": "90",
+            "type": "基础动作",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [],
+                "angles": [
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "一只手向一侧水平伸直",
+                        "organ1": "11",
+                        "organ2": "13",
+                        "organ3": "11",
+                        "organ4": "15",
+                        "angle1": "120",
+                        "angle2": "180"
+                    },
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "另一只手向胸前弯肘",
+                        "organ1": "12",
+                        "organ2": "14",
+                        "organ3": "12",
+                        "organ4": "16",
+                        "angle1": "0",
+                        "angle2": "90"
+                    }
+                ]
+            },
+            "keys": "num1"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "跳跃",
+            "level": "80",
+            "type": "基础动作",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "单脚抬起",
+                        "judge_point": "32",
+                        "standard": "31",
+                        "located": "上"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "num2"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "下蹲",
+            "level": "75",
+            "type": "基础动作",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [],
+                "angles": [
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "左腿下蹲角度",
+                        "organ1": "23",
+                        "organ2": "25",
+                        "organ3": "23",
+                        "organ4": "31",
+                        "angle1": "0",
+                        "angle2": "130"
+                    },
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "右腿下蹲角度",
+                        "organ1": "24",
+                        "organ2": "26",
+                        "organ3": "24",
+                        "organ4": "32",
+                        "angle1": "0",
+                        "angle2": "130"
+                    }
+                ]
+            },
+            "keys": "down+num2"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "防御",
+            "level": "70",
+            "type": "基础动作",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "双手在胸前区域",
+                        "judge_point": "15",
+                        "standard": "11",
+                        "located": "下"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "双手相互靠近",
+                        "judge_point": "15",
+                        "standard": "16",
+                        "located": "右"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "down"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "冲刺",
+            "level": "65",
+            "type": "基础动作",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左手放在左膝上",
+                        "judge_point": "15",
+                        "standard": "25",
+                        "located": "下"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右手放在右膝上",
+                        "judge_point": "16",
+                        "standard": "26",
+                        "located": "下"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "num3"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "远攻",
+            "level": "60",
+            "type": "技能",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左手向左侧伸展",
+                        "judge_point": "15",
+                        "standard": "11",
+                        "located": "左"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右手向右侧伸展",
+                        "judge_point": "16",
+                        "standard": "12",
+                        "located": "右"
+                    }
+                ],
+                "angles": [
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "左臂伸直",
+                        "organ1": "11",
+                        "organ2": "13",
+                        "organ3": "11",
+                        "organ4": "15",
+                        "angle1": "160",
+                        "angle2": "180"
+                    },
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "右臂伸直",
+                        "organ1": "12",
+                        "organ2": "14",
+                        "organ3": "12",
+                        "organ4": "16",
+                        "angle1": "160",
+                        "angle2": "180"
+                    }
+                ]
+            },
+            "keys": "num4"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "必杀技",
+            "level": "50",
+            "type": "大招",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [],
+                "angles": [
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "左臂向上弯曲",
+                        "organ1": "11",
+                        "organ2": "13",
+                        "organ3": "11",
+                        "organ4": "15",
+                        "angle1": "0",
+                        "angle2": "90"
+                    },
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "右臂向上弯曲",
+                        "organ1": "12",
+                        "organ2": "14",
+                        "organ3": "12",
+                        "organ4": "16",
+                        "angle1": "0",
+                        "angle2": "90"
+                    }
+                ]
+            },
+            "keys": "num5"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "召唤援助",
+            "level": "40",
+            "type": "特殊动作",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "一只手高过鼻子",
+                        "judge_point": "15",
+                        "standard": "0",
+                        "located": "上"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "另一只手向一侧伸展",
+                        "judge_point": "16",
+                        "standard": "12",
+                        "located": "右"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "num6"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "左移",
+            "level": "95",
+            "type": "移动",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左手向左侧伸展",
+                        "judge_point": "15",
+                        "standard": "11",
+                        "located": "左"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "left"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "右移",
+            "level": "95",
+            "type": "移动",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右手向右侧伸展",
+                        "judge_point": "16",
+                        "standard": "12",
+                        "located": "右"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "right"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "上+1",
+            "level": "70",
+            "type": "组合技能",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左手向左侧伸展",
+                        "judge_point": "15",
+                        "standard": "11",
+                        "located": "左"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右脚抬起",
+                        "judge_point": "32",
+                        "standard": "31",
+                        "located": "上"
+                    }
+                ],
+                "angles": [
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "左臂伸直",
+                        "organ1": "11",
+                        "organ2": "13",
+                        "organ3": "11",
+                        "organ4": "15",
+                        "angle1": "160",
+                        "angle2": "180"
+                    }
+                ]
+            },
+            "keys": "up+num1"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "下+1",
+            "level": "70",
+            "type": "组合技能",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右手向右侧伸展",
+                        "judge_point": "16",
+                        "standard": "12",
+                        "located": "右"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左脚抬起",
+                        "judge_point": "31",
+                        "standard": "32",
+                        "located": "上"
+                    }
+                ],
+                "angles": [
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "右臂伸直",
+                        "organ1": "12",
+                        "organ2": "14",
+                        "organ3": "12",
+                        "organ4": "16",
+                        "angle1": "160",
+                        "angle2": "180"
+                    }
+                ]
+            },
+            "keys": "down+num1"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "左+2",
+            "level": "75",
+            "type": "组合技能",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左手向左侧伸展",
+                        "judge_point": "15",
+                        "standard": "11",
+                        "located": "左"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左脚抬起",
+                        "judge_point": "31",
+                        "standard": "32",
+                        "located": "上"
+                    }
+                ],
+                "angles": [
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "左臂伸直",
+                        "organ1": "11",
+                        "organ2": "13",
+                        "organ3": "11",
+                        "organ4": "15",
+                        "angle1": "160",
+                        "angle2": "180"
+                    }
+                ]
+            },
+            "keys": "left+num2"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "右+2",
+            "level": "75",
+            "type": "组合技能",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右手向右侧伸展",
+                        "judge_point": "16",
+                        "standard": "12",
+                        "located": "右"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右脚抬起",
+                        "judge_point": "32",
+                        "standard": "31",
+                        "located": "上"
+                    }
+                ],
+                "angles": [
+                    {
+                        "py/object": "entity.angle.Angle",
+                        "description": "右臂伸直",
+                        "organ1": "12",
+                        "organ2": "14",
+                        "organ3": "12",
+                        "organ4": "16",
+                        "angle1": "160",
+                        "angle2": "180"
+                    }
+                ]
+            },
+            "keys": "right+num2"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "上+4",
+            "level": "65",
+            "type": "组合技能",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左手向上举",
+                        "judge_point": "15",
+                        "standard": "11",
+                        "located": "上"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右脚抬起",
+                        "judge_point": "32",
+                        "standard": "31",
+                        "located": "上"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "up+num4"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "下+4",
+            "level": "65",
+            "type": "组合技能",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "右手向上举",
+                        "judge_point": "16",
+                        "standard": "12",
+                        "located": "上"
+                    },
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "左脚抬起",
+                        "judge_point": "31",
+                        "standard": "32",
+                        "located": "上"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "down+num4"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "上+5",
+            "level": "45",
+            "type": "组合大招",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "双手高举过头顶",
+                        "judge_point": "15|16",
+                        "standard": "0",
+                        "located": "上"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "up+num5"
+        },
+        {
+            "py/object": "entity.action.Action",
+            "name": "下+5",
+            "level": "45",
+            "type": "组合大招",
+            "judge": {
+                "py/object": "entity.judge.Judge",
+                "positions": [
+                    {
+                        "py/object": "entity.position.Position",
+                        "description": "双手在腹部交叉",
+                        "judge_point": "15|16",
+                        "standard": "23|24",
+                        "located": "下"
+                    }
+                ],
+                "angles": []
+            },
+            "keys": "down+num5"
+        }
+    ]
+}
