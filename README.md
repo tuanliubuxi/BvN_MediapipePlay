@@ -1,7 +1,5 @@
 # 🎮 BvN MediaPipe 体感游戏控制器
 
-<div align="center">
-
 **用你的身体控制游戏，释放你的激情！**
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
